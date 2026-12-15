@@ -4,7 +4,7 @@ Aplicación web para visualizar el plan de estudios de **Ingeniería de Sistemas
 
 > Proyecto estudiantil, no oficial. Los datos fueron tomados del plan de estudios publicado por la universidad. Ante cualquier diferencia, prevalece el pensum oficial.
 
-**Demo:** 
+**Demo:** https://sator100.github.io/Pensum-Ingenieria-de-sistemas-UD/
 
 ## Características
 
