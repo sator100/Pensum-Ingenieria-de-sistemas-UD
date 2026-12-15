@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pensum interactivo · Ingeniería de Sistemas UD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="side"><div class="logo">UD</div><nav id="nav" aria-label="Rutas de formación"></nav><a class="av" data-pensum target="_blank" rel="noopener" title="Pensum oficial de la Universidad Distrital" aria-label="Pensum oficial de la Universidad Distrital"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 21h18"/></svg></a></aside>
+<div class="wrap">
+<div class="topbar">
+  <h1>Pensum</h1>
+  <label class="pill"><span class="dot"></span><select id="route" aria-label="Ruta de formación"></select></label>
+  <div class="mini"><span id="mtxt"></span><div class="bar"><i id="mfill"></i></div></div>
+  <a class="pill dark" data-pensum target="_blank" rel="noopener">Ingeniería de Sistemas · Plan 335</a>
+  <button class="pill icon" id="theme" aria-label="Cambiar tema" title="Cambiar entre modo claro y oscuro"></button>
+</div>
+<section class="stats">
+  <div class="hero"><p>Créditos vistos</p><strong id="seen">0</strong>
+    <div class="bar"><i id="fill"></i></div>
+    <div class="trio"><div><b id="tot">0</b>Total del pensum</div><div><b id="left">0</b>Faltantes</div></div></div>
+  <div class="panel"><div class="ring" id="ring"><b id="pct">0%</b></div><div><h3>Avance</h3><small>Rojo bajo 50 %, amarillo bajo 80 %, verde desde 80 %</small></div></div>
+  <div class="right">
+    <div class="chip"><div class="n" id="rid">R1</div><div><p>Ruta activa</p><small id="rname"></small></div></div>
+  </div>
+</section>
+<main><div class="board" id="board"></div></main>
+<div class="legend">
+  <span style="background:var(--cb)">Ciencias básicas</span><span style="background:var(--bi)">Básicas de ingeniería</span>
+  <span style="background:var(--ap)">Aplicadas de ingeniería</span><span style="background:var(--co)">Complementario</span><span style="background:var(--ex)">Extrínsecas</span>
+</div>
+<div class="total">Total de Créditos: 150</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
