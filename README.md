@@ -70,7 +70,7 @@ Los componentes se escriben con estas claves: `cb` (ciencias básicas), `bi` (b�
 
 **Extrínsecas:** como no tienen código propio, se les puede asignar uno (por ejemplo `EXT-I`, `EXT-II`, `EXT-III`) en `FIJAS` y usar ese mismo código en `SYLLABUS`.
 
-**Syllabus:** una materia sin enlace queda apuntando a `#`. Si los archivos están en un almacenamiento compartido, revisa que los permisos sean de solo lectura.
+**Syllabus:** una materia sin enlace queda apuntando a `#`.
 
 ## Tecnologías
 
@@ -82,8 +82,8 @@ Si encuentras un error en algún código, nombre o crédito, o quieres aportar u
 
 ## Autor
 
-_Tu nombre_ · Estudiante de Ingeniería de Sistemas, Universidad Distrital
+Cristian David Parroquiano Jimenez · Estudiante de Ingeniería de Sistemas, Universidad Distrital
 
 ## Licencia
 
-_Define aquí la licencia del proyecto (por ejemplo, MIT)._
+Sin licencia en lo que queda del 2026.
